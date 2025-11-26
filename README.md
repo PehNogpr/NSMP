@@ -1,0 +1,2 @@
+# NSMP
+Nacions Server MultiPlayer
